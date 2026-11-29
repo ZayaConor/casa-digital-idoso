@@ -6,6 +6,10 @@ Feito para apresentar a ideia ao cliente final (família, casa de repouso) e par
 
 > **Status:** demonstração visual funcionando. Os sensores e a pessoa são **simulados**. A integração com sensores reais (ESP32 + radar + Home Assistant) é a próxima etapa, descrita em [Como funciona de verdade](#como-funciona-de-verdade).
 
+### ▶ [Veja funcionando no navegador](https://zayaconor.github.io/casa-digital-idoso/)
+
+Abre direto no computador ou no celular, sem instalar nada. Clique em **▶ Apresentação** para ver a história de 60 segundos.
+
 ![Casa digital do idoso](docs/img/capa.png)
 
 | A pessoa caminhando | Queda no banheiro | Porta de entrada com sensor |
@@ -14,7 +18,7 @@ Feito para apresentar a ideia ao cliente final (família, casa de repouso) e par
 
 ## Como abrir
 
-Baixe o repositório e dê dois cliques em `index.html` (Chrome ou Edge, precisa de internet para carregar o Three.js). Use **F11** para tela cheia.
+Online: **https://zayaconor.github.io/casa-digital-idoso/**. Ou baixe o repositório e dê dois cliques em `index.html` (Chrome ou Edge, precisa de internet para carregar o Three.js). Use **F11** para tela cheia.
 
 | Tecla / botão | O que faz |
 |---|---|
