@@ -6,7 +6,7 @@ Feito para apresentar a ideia ao cliente final (família, casa de repouso) e par
 
 > **Status:** demonstração visual funcionando. Os sensores e a pessoa são **simulados**. A integração com sensores reais (ESP32 + radar + Home Assistant) é a próxima etapa, descrita em [Como funciona de verdade](#como-funciona-de-verdade).
 
-![Visão geral da casa](docs/img/visao-geral.jpg)
+![Casa digital do idoso](docs/img/capa.png)
 
 | A pessoa caminhando | Queda no banheiro | Porta de entrada com sensor |
 |---|---|---|
